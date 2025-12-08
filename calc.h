@@ -11,6 +11,8 @@ struct symtab {
   char *name;
   double (*funcptr)();
   double value;
+
+  
 } symtab[SYMBOLTABLESIZE];
 
 struct symtab *symlook();
