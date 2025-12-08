@@ -6,7 +6,7 @@
     E-mail:  josepht5@umbc.edu
     Description:
       A Yacc grammar for a simple calculator using infix notation.
-*/
+*/``
 
 %{ 
 #include "calc.h"
